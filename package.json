@@ -1,0 +1,28 @@
+{
+  "name": "llm-prompt-router",
+  "version": "1.0.0",
+  "description": "LLM Prompt Router for Intent Classification",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+
+    "start": "node src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sailakshmidurga/LLM-prompt-router.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sailakshmidurga/LLM-prompt-router/issues"
+  },
+  "homepage": "https://github.com/sailakshmidurga/LLM-prompt-router#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "uuid": "^13.0.0"
+  }
+}
