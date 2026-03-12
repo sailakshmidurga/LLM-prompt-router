@@ -1,0 +1,12 @@
+version: "3"
+
+services:
+  prompt-router:
+    build: .
+    container_name: llm-prompt-router
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+    stdin_open: true
+    tty: true
